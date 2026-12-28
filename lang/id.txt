@@ -329,6 +329,10 @@ Cheveux de Tarzan	Rambut Tarzan
 Pagne léopard	Cawat macan tutul
 Liane	Sulur
 Tarzan	Tarzan
+Cușmă	Cușmă
+Chemise brodée	Kemeja bordir
+Drapeau moldave	Bendera Moldova
+Moldave	Moldova
 Coût estimé	Perkiraan biaya
 Masqué	Sembunyikan
 Ce que tes tokens coûteraient au prix public de l'API Claude. Avec un abonnement, ce n'est pas ce que tu paies.	Biaya tokenmu dengan harga publik API Claude. Jika berlangganan, bukan ini yang kamu bayar.

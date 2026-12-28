@@ -1,8 +1,10 @@
 import math
+import random
 
 import bpy
+from mathutils import Euler, Vector
 
-from claude3d import TAU, arc, ball, box, cone, empty, glow, material, ring
+from claude3d import TAU, arc, ball, box, cone, empty, finish, glow, material, ring
 
 
 def shiny(name, color, metallic=0.5, roughness=0.22):
@@ -259,4 +261,75 @@ def more(hero):
     stem, foliage = material("stem", (0.10, 0.20, 0.035), 0.65), material("foliage", (0.09, 0.50, 0.07), 0.5, 0, 0.3)
     worn["vine"] = [arc([(0.05, 0, -0.30), (-0.04, 0, -0.14), (0.02, 0, 0.0), (0.05, 0, 0.20), (-0.05, 0, 0.36), (0.03, 0, 0.56)], 0.030, stem, hand), arc([(0.05, 0, -0.30), (0.10, 0, -0.38), (0.17, 0, -0.33), (0.13, 0, -0.27)], 0.020, stem, hand)]
     worn["vine"] += [turned(ball((0.17, 0.035, 0.085), (x + 0.075 * side, -0.02, z), foliage, hand), y=-side * 28) for side, x, z in ((1, 0.02, 0.17), (-1, 0.0, 0.29), (1, -0.02, 0.41), (-1, 0.01, 0.52), (-1, 0.0, -0.20))]
+
+    wool, fleece = material("wool", (0.060, 0.046, 0.040), 0.75, 0, 0.1), material("fleece", (0.88, 0.84, 0.76), 0.9)
+    dice = random.Random(3)
+
+    def curl(place, normal, size, mat):
+        o = ring(size, size * 0.52, (1, dice.uniform(0.7, 1), 1), place, mat, on)
+        o.rotation_euler = (Vector(normal).to_track_quat("Z", "Y") @ Euler((dice.uniform(-0.5, 0.5), dice.uniform(-0.5, 0.5), dice.uniform(0, TAU))).to_quaternion()).to_euler()
+        return o
+
+    worn["lambskin"] = [cone(0.29, 0.25, 0.22, (0, 0, 0.435), wool, on), ball((0.50, 0.50, 0.15), (0, 0, 0.545), wool, on)]
+    for k in range(210):
+        a, rise = k * 2.39996 + dice.uniform(-0.12, 0.12), (k + 0.5) / 210
+        if rise < 0.72:
+            z, r, up = 0.345 + 0.21 * rise / 0.72, 0.29 - 0.04 * rise / 0.72, 0.15
+        else:
+            r = 0.25 * math.sqrt((1 - rise) / 0.28)
+            z, up = 0.545 + 0.075 * math.sqrt(max(1 - (r / 0.25) ** 2, 0)), 2.5 - 7 * r
+        worn["lambskin"].append(curl((r * math.cos(a), r * math.sin(a), z), (math.cos(a), math.sin(a), up), dice.uniform(0.022, 0.034), wool))
+
+    linen, thread, hide = material("flax", (0.90, 0.88, 0.82), 0.8), material("thread", (0.62, 0.012, 0.025), 0.6), material("hide", (0.16, 0.055, 0.022), 0.6, 0, 0.2)
+
+    def stitch(size, place, mat, parent=on):
+        return turned(box((size, 0.02, size), place, 0.004, mat, parent), y=45)
+
+    def tuft(x, y, z):
+        return [ball((dice.uniform(0.042, 0.070),) * 3, (x + dice.uniform(-0.012, 0.012), y + dice.uniform(-0.010, 0.010), z + dice.uniform(-0.014, 0.014)), fleece, on) for _ in range(2)]
+
+    worn["folkshirt"] = [box((1.035, 0.655, 0.235), (0, 0, -0.245), 0.09, linen, on), box((1.045, 0.665, 0.070), (0, 0, -0.262), 0.025, thread, on), box((0.62, 0.02, 0.016), (0, -0.327, -0.327), 0.006, thread, on)]
+    worn["folkshirt"] += [stitch(0.036, (0.11 * k, -0.334, -0.262), yellow) for k in range(-2, 3)] + [stitch(0.032, (0.055 + 0.11 * k, -0.334, -0.262), linen) for k in range(-3, 3)]
+    for side in (-1, 1):
+        worn["folkshirt"] += [box((0.022, 0.02, 0.10), (side * 0.035, -0.327, -0.180), 0.006, thread, on), stitch(0.040, (side * 0.105, -0.327, -0.180), thread), stitch(0.028, (side * 0.175, -0.327, -0.180), blue)]
+        worn["folkshirt"].append(box((0.25, 0.70, 0.245), (side * 0.415, 0, -0.240), 0.07, hide, on))
+        for k in range(9):
+            worn["folkshirt"] += tuft(side * 0.285, -0.338, -0.135 - 0.026 * k)
+        for k in range(15):
+            worn["folkshirt"] += tuft(side * (0.30 + 0.0165 * min(k, 13)), -0.338, -0.350)
+        for k in range(16):
+            worn["folkshirt"] += tuft(side * 0.525, -0.32 + 0.042 * k, -0.350)
+        worn["folkshirt"] += petals((side * 0.415, -0.350, -0.235), 0.030, 0.040, 5, thread, yellow, on)
+
+        arm = hero.arms[0 if side < 0 else 1]
+        worn["folkshirt"] += [ball((0.34, 0.29, 0.29), (side * 0.10, 0, 0), linen, arm), box((0.050, 0.225, 0.225), (side * 0.235, 0, 0), 0.02, thread, arm)]
+        worn["folkshirt"] += [stitch(0.030, (side * 0.235, -0.113, z), yellow, arm) for z in (-0.055, 0, 0.055)]
+        worn["folkshirt"] += [stitch(size, (side * 0.10, -0.142, z), mat, arm) for size, z, mat in ((0.050, 0, thread), (0.030, 0.060, blue), (0.030, -0.060, blue))]
+    worn["folkshirt"].append(box((0.98, 0.10, 0.245), (0, 0.302, -0.240), 0.045, hide, on))
+    for k in range(25):
+        worn["folkshirt"] += tuft(-0.50 + 0.042 * k, 0.345, -0.350)
+
+    hand = held("moldova", -22)
+    hand.location.x = 0.27
+    worn["moldova"] = [cone(0.018, 0.018, 0.76, (0, 0, 0.17), brown, hand), ball((0.055,) * 3, (0, 0, 0.56), gold, hand)]
+
+    stripe, tall, top = 0.084, 0.185, 0.525
+
+    def ripple(x):
+        return -0.024 * math.sin(TAU * x / 0.24) * min(x / 0.08, 1)
+
+    for k, mat in enumerate((blue, yellow, red)):
+        mesh = bpy.data.meshes.new("stripe")
+        xs = [0.012 + stripe * (k + j / 10) for j in range(11)]
+        mesh.from_pydata([(x, ripple(x), z) for x in xs for z in (top - tall, top)], [], [(2 * j, 2 * j + 2, 2 * j + 3, 2 * j + 1) for j in range(10)])
+        o = bpy.data.objects.new("stripe", mesh)
+        bpy.context.collection.objects.link(o)
+        solid = o.modifiers.new("solid", "SOLIDIFY")
+        solid.thickness = 0.012
+        worn["moldova"].append(finish(o, mat, hand))
+    x, z = 0.012 + 1.5 * stripe, top - tall / 2
+    front = ripple(x) - 0.012
+    worn["moldova"] += [ball((0.034, 0.016, 0.085), (x, front, z), brown, hand), ball((0.026, 0.018, 0.026), (x - 0.004, front, z + 0.052), brown, hand)]
+    worn["moldova"] += [turned(ball((0.024, 0.014, 0.080), (x + side * 0.029, front, z + 0.004), brown, hand), y=-side * 24) for side in (-1, 1)]
+    worn["moldova"] += [box((0.036, 0.012, 0.022), (x, front - 0.010, z + 0.009), 0.003, red, hand), box((0.036, 0.012, 0.022), (x, front - 0.010, z - 0.013), 0.003, blue, hand), ball((0.014, 0.012, 0.016), (x, front - 0.018, z), gold, hand)]
     return worn

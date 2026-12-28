@@ -329,6 +329,10 @@ Cheveux de Tarzan	ターザンの髪
 Pagne léopard	ヒョウ柄の腰巻き
 Liane	つる
 Tarzan	ターザン
+Cușmă	クシュマ
+Chemise brodée	刺繍シャツ
+Drapeau moldave	モルドバの国旗
+Moldave	モルドバ風
 Coût estimé	推定コスト
 Masqué	表示しない
 Ce que tes tokens coûteraient au prix public de l'API Claude. Avec un abonnement, ce n'est pas ce que tu paies.	Claude APIの公開価格で計算した場合の金額です。サブスクリプションの場合、実際の支払額ではありません。

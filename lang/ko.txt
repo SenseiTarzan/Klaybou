@@ -329,6 +329,10 @@ Cheveux de Tarzan	타잔 머리
 Pagne léopard	표범 무늬 허리천
 Liane	덩굴
 Tarzan	타잔
+Cușmă	쿠슈머
+Chemise brodée	자수 셔츠
+Drapeau moldave	몰도바 국기
+Moldave	몰도바
 Coût estimé	예상 비용
 Masqué	숨기기
 Ce que tes tokens coûteraient au prix public de l'API Claude. Avec un abonnement, ce n'est pas ce que tu paies.	Claude API 공개 가격으로 계산한 금액입니다. 구독 중이라면 실제로 내는 금액이 아닙니다.

@@ -329,6 +329,10 @@ Cheveux de Tarzan	Tarzan-Haare
 Pagne léopard	Leopardenschurz
 Liane	Liane
 Tarzan	Tarzan
+Cușmă	Lammfellmütze
+Chemise brodée	Besticktes Hemd
+Drapeau moldave	Moldauische Flagge
+Moldave	Moldauisch
 Coût estimé	Geschätzte Kosten
 Masqué	Ausblenden
 Ce que tes tokens coûteraient au prix public de l'API Claude. Avec un abonnement, ce n'est pas ce que tu paies.	So viel würden deine Tokens zum öffentlichen Preis der Claude-API kosten. Mit einem Abo zahlst du diesen Betrag nicht.

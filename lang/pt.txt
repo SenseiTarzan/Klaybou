@@ -329,6 +329,10 @@ Cheveux de Tarzan	Cabelo do Tarzan
 Pagne léopard	Tanga de leopardo
 Liane	Cipó
 Tarzan	Tarzan
+Cușmă	Cușmă
+Chemise brodée	Camisa bordada
+Drapeau moldave	Bandeira moldava
+Moldave	Moldavo
 Coût estimé	Custo estimado
 Masqué	Oculto
 Ce que tes tokens coûteraient au prix public de l'API Claude. Avec un abonnement, ce n'est pas ce que tu paies.	Quanto seus tokens custariam no preço público da API do Claude. Com uma assinatura, não é isso que você paga.

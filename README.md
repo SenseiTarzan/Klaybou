@@ -81,7 +81,7 @@ The more you use, the further Klaybou goes: thirty levels, each with its own cha
 
 ## Make it yours
 
-A name, 25 colors or your own, and 59 accessories to combine: head, face, body, back and hand. In a hurry? Pick one of 17 full outfits, or let Klaybou surprise you.
+A name, 25 colors or your own, and 62 accessories to combine: head, face, body, back and hand. In a hurry? Pick one of 18 full outfits, or let Klaybou surprise you.
 
 <p align="center"><img src="docs/looks.webp" alt="Twelve Klaybous with different colors and accessories" width="100%"></p>
 
@@ -143,7 +143,7 @@ It works when Claude works, naps when nothing is going on, dances when music pla
 
 **Make it yours**
 
-- 59 accessories in five places, 17 full outfits, a random pick, 25 colors or your own.
+- 62 accessories in five places, 18 full outfits, a random pick, 25 colors or your own.
 - Dark or white theme, three sizes, eight positions or free on the screen.
 - Light 2D mode, dancing to music, Sigma mode.
 - Starts with the computer, with Claude, or only by hand.

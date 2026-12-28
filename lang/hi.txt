@@ -329,6 +329,10 @@ Cheveux de Tarzan	टार्ज़न के बाल
 Pagne léopard	तेंदुए की लंगोटी
 Liane	बेल
 Tarzan	टार्ज़न
+Cușmă	कुश्मा
+Chemise brodée	कढ़ाईदार कमीज़
+Drapeau moldave	मोल्दोवा का झंडा
+Moldave	मोल्दोवाई
 Coût estimé	अनुमानित खर्च
 Masqué	छिपाएँ
 Ce que tes tokens coûteraient au prix public de l'API Claude. Avec un abonnement, ce n'est pas ce que tu paies.	Claude API की सार्वजनिक कीमत पर आपके टोकन का खर्च। सब्सक्रिप्शन में आप यह रकम नहीं देते।

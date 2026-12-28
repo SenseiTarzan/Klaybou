@@ -81,7 +81,7 @@ Plus tu en utilises, plus Klaybou va loin : trente niveaux, chacun avec son pers
 
 ## À ton goût
 
-Un nom, 25 couleurs ou la tienne, et 59 accessoires à combiner : tête, visage, corps, dos et main. Pas envie de choisir ? Prends une des 17 tenues complètes, ou laisse faire le hasard.
+Un nom, 25 couleurs ou la tienne, et 62 accessoires à combiner : tête, visage, corps, dos et main. Pas envie de choisir ? Prends une des 18 tenues complètes, ou laisse faire le hasard.
 
 <p align="center"><img src="docs/looks.webp" alt="Douze Klaybou avec des couleurs et des accessoires différents" width="100%"></p>
 
@@ -143,7 +143,7 @@ Elle travaille quand Claude travaille, fait la sieste quand il ne se passe rien,
 
 **Le mettre à ton goût**
 
-- 59 accessoires sur cinq emplacements, 17 tenues complètes, un tirage au hasard, 25 couleurs ou la tienne.
+- 62 accessoires sur cinq emplacements, 18 tenues complètes, un tirage au hasard, 25 couleurs ou la tienne.
 - Thème noir ou blanc, trois tailles, huit positions ou en liberté sur l'écran.
 - Mode 2D léger, danse avec la musique, mode Sigma.
 - Lancement avec l'ordinateur, avec Claude, ou seulement à la main.
