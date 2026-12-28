@@ -175,6 +175,8 @@ namespace Klaybou
             return new Rect(x, y, w, h);
         }
 
+        public Rect Shown { get { return Panel(); } }
+
         public bool Moving { get { return fade < 1 || !width.Resting || !height.Resting || !radius.Resting; } }
 
         double OpenWidth { get { return card != null && card.Item != null ? 900 : Settings.Free && (card == null || card.Ask == null) ? 500 : 660; } }

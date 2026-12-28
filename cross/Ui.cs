@@ -152,6 +152,7 @@ public static class Ui
         window.CanResize = false;
         window.WindowStartupLocation = WindowStartupLocation.CenterScreen;
         window.Icon = Icon;
+        window.LayoutUpdated += (_, _) => { if (window.Content is Border frame) Touchable.Only(window, frame.Bounds); };
     }
 
     public static void Browse(string address) { Open(address); }

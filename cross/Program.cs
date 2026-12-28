@@ -32,7 +32,8 @@ public class OverlayWindow : Pane
     Card shown;
     DateTime toastEnd;
     static readonly TimeSpan ShortestFrame = TimeSpan.FromMilliseconds(7);
-    TimeSpan lastMove;
+    static readonly TimeSpan OutlineEvery = TimeSpan.FromSeconds(0.2);
+    TimeSpan lastMove, lastOutline;
     TimeSpan? lastFrame;
     bool gliding, framing;
     Companion companion;
@@ -69,6 +70,7 @@ public class OverlayWindow : Pane
         Shortcuts.Pressed += OnShortcut;
         Settings.Changed += Adopt;
         Opened += (_, _) => Adopt();
+        LayoutUpdated += (_, _) => Yield();
         animation.Tick += seconds => Advance(seconds, Settings.Flat ? seconds : Math.Min(seconds, 0.1));
         refresh.Tick += (_, _) => Refresh();
         refresh.Start();
@@ -131,11 +133,24 @@ public class OverlayWindow : Pane
     {
         var awake = Settings.Launch != Launch.Claude || claudeOpen || demo.IsRunning || customize != null;
         Place(awake && !view.Hidden);
+        Yield();
         if (companion != null && companion.IsVisible != awake) { if (awake) companion.Show(); else companion.Hide(); }
+        // Changer la zone sous la souris peut faire perdre un clic en cours.
+        if (companion is { IsPointerOver: false } && clock.Elapsed - lastOutline > OutlineEvery)
+        {
+            lastOutline = clock.Elapsed;
+            Touchable.OnlyDrawn(companion);
+        }
         Glide(awake && IsVisible && view.Moving);
         var fps = awake && !gliding ? Math.Max(view.FramesPerSecond, companion?.Rate ?? 0) : 0;
         if (fps > 0) animation.Interval = 1.0 / fps;
         animation.Running = fps > 0;
+    }
+
+    // Tout ce qui entoure le panneau est vide : les clics doivent aller aux fenêtres du dessous.
+    void Yield()
+    {
+        if (view.TransformToVisual(this) is { } matrix) Touchable.Only(this, view.Shown.TransformToAABB(matrix));
     }
 
     void Place(bool shown)
