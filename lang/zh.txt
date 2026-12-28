@@ -329,6 +329,10 @@ Cheveux de Tarzan	泰山长发
 Pagne léopard	豹纹腰布
 Liane	藤蔓
 Tarzan	泰山
+Cușmă	羊羔皮帽
+Chemise brodée	刺绣衬衫
+Drapeau moldave	摩尔多瓦国旗
+Moldave	摩尔多瓦
 Coût estimé	预估费用
 Masqué	隐藏
 Ce que tes tokens coûteraient au prix public de l'API Claude. Avec un abonnement, ce n'est pas ce que tu paies.	按 Claude API 公开价格计算的费用。如果你是订阅用户，这不是你实际支付的金额。

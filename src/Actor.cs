@@ -70,7 +70,7 @@ namespace Klaybou
             if (untilSigma <= 0)
             {
                 untilSigma = SigmaDelay();
-                if (Settings.Sigma) mascot.Play(Settings.Tarzan ? "swing" : "sigma", pose);
+                if (Settings.Sigma) mascot.Play(Settings.Tarzan ? "swing" : Settings.Moldovan ? "hora" : "sigma", pose);
                 return;
             }
             if (!music) return;

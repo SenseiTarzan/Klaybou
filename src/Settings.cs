@@ -83,7 +83,7 @@ namespace Klaybou
             new Choice("", "Aucun"), new Choice("crown", "Couronne"), new Choice("cap", "Casquette"), new Choice("tophat", "Haut-de-forme"), new Choice("santa", "Bonnet de Noël"),
             new Choice("beanie", "Bonnet à pompon"), new Choice("cowboy", "Cow-boy"), new Choice("wizard", "Sorcier"), new Choice("viking", "Viking"), new Choice("catears", "Oreilles de chat"), new Choice("halo", "Auréole"),
             new Choice("chef", "Toque"), new Choice("grad", "Chapeau de diplômé"), new Choice("bunny", "Oreilles de lapin"), new Choice("unicorn", "Licorne"), new Choice("propeller", "Casquette à hélice"), new Choice("hardhat", "Casque de chantier"),
-            new Choice("flowers", "Couronne de fleurs"), new Choice("beret", "Béret"), new Choice("mohawk", "Crête"), new Choice("horns", "Cornes"), new Choice("sombrero", "Sombrero"), new Choice("gamer", "Casque gamer"), new Choice("jungle", "Cheveux de Tarzan")
+            new Choice("flowers", "Couronne de fleurs"), new Choice("beret", "Béret"), new Choice("mohawk", "Crête"), new Choice("horns", "Cornes"), new Choice("sombrero", "Sombrero"), new Choice("gamer", "Casque gamer"), new Choice("jungle", "Cheveux de Tarzan"), new Choice("lambskin", "Cușmă")
         };
 
         public static readonly Choice[] Faces =
@@ -95,7 +95,7 @@ namespace Klaybou
         public static readonly Choice[] Bodies =
         {
             new Choice("", "Aucun"), new Choice("bow", "Nœud papillon"), new Choice("scarf", "Écharpe"), new Choice("tie", "Cravate"), new Choice("chain", "Chaîne en or"), new Choice("medal", "Médaille"),
-            new Choice("lei", "Collier de fleurs"), new Choice("belt", "Ceinture de champion"), new Choice("tutu", "Tutu"), new Choice("buoy", "Bouée canard"), new Choice("loincloth", "Pagne léopard")
+            new Choice("lei", "Collier de fleurs"), new Choice("belt", "Ceinture de champion"), new Choice("tutu", "Tutu"), new Choice("buoy", "Bouée canard"), new Choice("loincloth", "Pagne léopard"), new Choice("folkshirt", "Chemise brodée")
         };
 
         public static readonly Choice[] Backs =
@@ -105,7 +105,7 @@ namespace Klaybou
 
         public static readonly Choice[] Hands =
         {
-            new Choice("", "Aucun"), new Choice("sword", "Épée"), new Choice("saber", "Sabre laser"), new Choice("wand", "Baguette magique"), new Choice("pickaxe", "Pioche"), new Choice("pad", "Manette"), new Choice("balloon", "Ballon"), new Choice("cone", "Glace"), new Choice("mug", "Café"), new Choice("vine", "Liane")
+            new Choice("", "Aucun"), new Choice("sword", "Épée"), new Choice("saber", "Sabre laser"), new Choice("wand", "Baguette magique"), new Choice("pickaxe", "Pioche"), new Choice("pad", "Manette"), new Choice("balloon", "Ballon"), new Choice("cone", "Glace"), new Choice("mug", "Café"), new Choice("vine", "Liane"), new Choice("moldova", "Drapeau moldave")
         };
 
         public static readonly Outfit[] Outfits =
@@ -113,10 +113,12 @@ namespace Klaybou
             new Outfit("Gamer", "gamer", "", "chain", "", "pad"), new Outfit("Magicien", "wizard", "beard", "", "cape", "wand"), new Outfit("Guerrier viking", "viking", "beard", "belt", "", "sword"), new Outfit("Mineur", "hardhat", "", "", "backpack", "pickaxe"),
             new Outfit("Vacances", "flowers", "sunnies", "buoy", "", "cone"), new Outfit("Grand chef", "chef", "moustache", "scarf", "", "mug"), new Outfit("Diplômé", "grad", "glasses", "tie", "", "mug"), new Outfit("Champion", "crown", "sunnies", "belt", "cape", ""),
             new Outfit("Fiesta", "sombrero", "moustache", "lei", "", ""), new Outfit("Ange", "halo", "", "", "angel", "wand"), new Outfit("Diable", "horns", "", "", "bat", ""), new Outfit("Fée licorne", "unicorn", "hearts", "tutu", "butterfly", "balloon"),
-            new Outfit("Ninja", "", "ninja", "", "", "sword"), new Outfit("Pilote du futur", "", "vr", "", "jetpack", "saber"), new Outfit("Rappeur", "cap", "sunnies", "chain", "", ""), new Outfit("Père Noël", "santa", "beard", "", "backpack", ""), new Outfit("Tarzan", "jungle", "", "loincloth", "", "vine")
+            new Outfit("Ninja", "", "ninja", "", "", "sword"), new Outfit("Pilote du futur", "", "vr", "", "jetpack", "saber"), new Outfit("Rappeur", "cap", "sunnies", "chain", "", ""), new Outfit("Père Noël", "santa", "beard", "", "backpack", ""), new Outfit("Tarzan", "jungle", "", "loincloth", "", "vine"), new Outfit("Moldave", "lambskin", "", "folkshirt", "", "moldova")
         };
 
         public static bool Tarzan { get { return Outfits.First(o => o.Name == "Tarzan").IsWorn; } }
+
+        public static bool Moldovan { get { return Outfits.First(o => o.Name == "Moldave").IsWorn; } }
 
         static readonly Random random = new Random();
 
