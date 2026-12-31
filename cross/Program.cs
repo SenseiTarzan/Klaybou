@@ -222,6 +222,7 @@ public class OverlayWindow : Pane
         {
             customize = new CustomizeWindow();
             customize.Closed += (_, _) => customize = null;
+            customize.Quitting += () => (Application.Current?.ApplicationLifetime as IClassicDesktopStyleApplicationLifetime)?.Shutdown();
             customize.Show();
         }
         if (page != null) customize.Turn(page);

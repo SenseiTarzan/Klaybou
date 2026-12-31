@@ -166,6 +166,7 @@ De temps en temps, pendant qu'il travaille.	Sesekali, saat bekerja.
 Annoncer les tâches finies	Umumkan tugas selesai
 Une carte s'ouvre quelques secondes à la fin de chaque tâche.	Kartu terbuka beberapa detik saat tugas selesai.
 Tout remettre par défaut	Atur ulang semua
+Éteindre Klaybou	Matikan Klaybou
 {0} tokens aujourd'hui, dont {1} écrits par Claude	{0} token hari ini, {1} ditulis Claude
 Sans compter {0} relus depuis le cache.	Tidak termasuk {0} yang dibaca ulang dari cache.
 Petite pousse	Tunas kecil

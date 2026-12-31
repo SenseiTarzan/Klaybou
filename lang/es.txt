@@ -166,6 +166,7 @@ De temps en temps, pendant qu'il travaille.	De vez en cuando, mientras trabaja.
 Annoncer les tâches finies	Anunciar las tareas terminadas
 Une carte s'ouvre quelques secondes à la fin de chaque tâche.	Se abre una tarjeta unos segundos al terminar cada tarea.
 Tout remettre par défaut	Restablecer todo
+Éteindre Klaybou	Apagar Klaybou
 {0} tokens aujourd'hui, dont {1} écrits par Claude	{0} tokens hoy, {1} escritos por Claude
 Sans compter {0} relus depuis le cache.	Sin contar {0} releídos de la caché.
 Petite pousse	Pequeño brote

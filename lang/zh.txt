@@ -166,6 +166,7 @@ De temps en temps, pendant qu'il travaille.	工作时偶尔出现。
 Annoncer les tâches finies	提醒已完成的任务
 Une carte s'ouvre quelques secondes à la fin de chaque tâche.	每个任务结束时，卡片会打开几秒。
 Tout remettre par défaut	全部重置
+Éteindre Klaybou	关闭 Klaybou
 {0} tokens aujourd'hui, dont {1} écrits par Claude	今天 {0} 词元，其中 {1} 由 Claude 写出
 Sans compter {0} relus depuis le cache.	不含从缓存重读的 {0}。
 Petite pousse	小嫩芽

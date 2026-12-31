@@ -166,6 +166,7 @@ De temps en temps, pendant qu'il travaille.	कभी-कभी, काम क�
 Annoncer les tâches finies	पूरे हुए काम बताए
 Une carte s'ouvre quelques secondes à la fin de chaque tâche.	हर काम पूरा होने पर कुछ सेकंड के लिए कार्ड खुलता है।
 Tout remettre par défaut	सब रीसेट करें
+Éteindre Klaybou	Klaybou बंद करें
 {0} tokens aujourd'hui, dont {1} écrits par Claude	आज {0} टोकन, जिनमें {1} Claude ने लिखे
 Sans compter {0} relus depuis le cache.	कैश से दोबारा पढ़े {0} छोड़कर।
 Petite pousse	नन्हा अंकुर

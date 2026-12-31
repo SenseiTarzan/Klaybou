@@ -26,6 +26,7 @@ namespace Klaybou
             root = AutomationElement.FromHandle(window);
             this.before = before;
             parked = before == window ? null : ParkedWindow.Park(window);
+            if (parked != null) log("parked at " + parked.Where);
         }
 
         public static ClaudeApp Connect(Action<string> log) { return Connect(log, Win.GetForegroundWindow()); }
@@ -408,7 +409,11 @@ namespace Klaybou
 
         public void Dispose()
         {
-            if (parked != null) parked.Restore(!focusTaken && !discreet);
+            if (parked != null)
+            {
+                log("unparked from " + parked.Where);
+                parked.Restore(!focusTaken && !discreet);
+            }
             parked = null;
             pixels.Dispose();
         }
@@ -616,6 +621,18 @@ namespace Klaybou
         }
 
         public bool IsInFront { get { return Win.GetForegroundWindow() == window; } }
+
+        public string Where
+        {
+            get
+            {
+                Win.Rect r;
+                Win.GetWindowRect(window, out r);
+                return Told(r) + (Win.GetForegroundWindow() == window ? " in front" : "") + ", screens " + string.Join(" ", Screens.All().Select(Told));
+            }
+        }
+
+        static string Told(Win.Rect r) { return r.Left + "," + r.Top + " " + (r.Right - r.Left) + "x" + (r.Bottom - r.Top); }
 
         public void Restore(bool keepInFront)
         {

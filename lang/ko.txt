@@ -166,6 +166,7 @@ De temps en temps, pendant qu'il travaille.	일하는 동안 가끔.
 Annoncer les tâches finies	끝난 작업 알리기
 Une carte s'ouvre quelques secondes à la fin de chaque tâche.	작업이 끝나면 카드가 몇 초 동안 열려요.
 Tout remettre par défaut	모두 초기화
+Éteindre Klaybou	Klaybou 끄기
 {0} tokens aujourd'hui, dont {1} écrits par Claude	오늘 {0} 토큰, 그중 {1}는 Claude가 씀
 Sans compter {0} relus depuis le cache.	캐시에서 다시 읽은 {0}는 제외.
 Petite pousse	작은 새싹

@@ -199,6 +199,7 @@ namespace Klaybou
             {
                 customize = new CustomizeWindow();
                 customize.Closed += (s, e) => customize = null;
+                customize.Quitting += Close;
                 customize.Show();
             }
             if (page != null) customize.Turn(page);

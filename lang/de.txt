@@ -166,6 +166,7 @@ De temps en temps, pendant qu'il travaille.	Ab und zu, während er arbeitet.
 Annoncer les tâches finies	Fertige Aufgaben melden
 Une carte s'ouvre quelques secondes à la fin de chaque tâche.	Am Ende jeder Aufgabe öffnet sich kurz eine Karte.
 Tout remettre par défaut	Alles zurücksetzen
+Éteindre Klaybou	Klaybou beenden
 {0} tokens aujourd'hui, dont {1} écrits par Claude	{0} Tokens heute, davon {1} von Claude geschrieben
 Sans compter {0} relus depuis le cache.	Ohne {0} aus dem Cache gelesene Tokens.
 Petite pousse	Kleiner Spross

@@ -10,7 +10,7 @@ namespace Klaybou
 
     public static class Updates
     {
-        public const string Current = "1.4.3";
+        public const string Current = "1.4.4";
         public static string Feed = "https://api.github.com/repos/PerzivalFr/Klaybou/releases/latest";
         const string Page = "https://github.com/PerzivalFr/Klaybou/releases/latest";
         const int LongestAnswer = 1 << 20;

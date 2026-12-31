@@ -166,6 +166,7 @@ De temps en temps, pendant qu'il travaille.	Ogni tanto, mentre lavora.
 Annoncer les tâches finies	Annuncia le attività finite
 Une carte s'ouvre quelques secondes à la fin de chaque tâche.	Alla fine di ogni attività si apre una scheda per qualche secondo.
 Tout remettre par défaut	Ripristina tutto
+Éteindre Klaybou	Spegni Klaybou
 {0} tokens aujourd'hui, dont {1} écrits par Claude	{0} token oggi, {1} scritti da Claude
 Sans compter {0} relus depuis le cache.	Senza contare {0} riletti dalla cache.
 Petite pousse	Piccolo germoglio

@@ -166,6 +166,7 @@ De temps en temps, pendant qu'il travaille.	作業中、たまに。
 Annoncer les tâches finies	完了したタスクを知らせる
 Une carte s'ouvre quelques secondes à la fin de chaque tâche.	タスクが終わるとカードが数秒開きます。
 Tout remettre par défaut	すべて初期設定に戻す
+Éteindre Klaybou	Klaybou を終了
 {0} tokens aujourd'hui, dont {1} écrits par Claude	今日は{0}トークン、うち{1}はClaudeが書いたもの
 Sans compter {0} relus depuis le cache.	キャッシュからの再読み込み{0}は含みません。
 Petite pousse	小さな芽

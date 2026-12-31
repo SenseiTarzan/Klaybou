@@ -138,7 +138,7 @@ namespace Klaybou
             { "Danser avec la musique", "Dance to music" }, { "Quand il travaille et qu'une appli joue de la musique.", "While it works and an app is playing music." },
             { "Mode Sigma", "Sigma mode" }, { "De temps en temps, pendant qu'il travaille.", "Now and then, while it works." },
             { "Annoncer les tâches finies", "Announce finished tasks" }, { "Une carte s'ouvre quelques secondes à la fin de chaque tâche.", "A card opens for a few seconds when a task ends." },
-            { "Tout remettre par défaut", "Reset everything" },
+            { "Tout remettre par défaut", "Reset everything" }, { "Éteindre Klaybou", "Turn off Klaybou" },
             { "{0} tokens aujourd'hui, dont {1} écrits par Claude", "{0} tokens today, {1} of them written by Claude" },
             { "Sans compter {0} relus depuis le cache.", "Not counting {0} read back from the cache." },
             { "Guide", "Guide" }, { "Langue", "Language" }, { "Automatique", "Automatic" }, { "Petite pousse", "Little sprout" }, { "Équilibriste", "Balancing act" }, { "Lancé", "On the run" }, { "En surchauffe", "Overheating" }, { "Gros biscoteaux", "Big muscles" }, { "Grand patron", "Big boss" }, { "Bain d'or", "Gold bath" }, { "Pharaon", "Pharaoh" }, { "Dragon", "Dragon" }, { "En orbite", "In orbit" }, { "Zen absolu", "Pure zen" }, { "Bien réveillé", "Wide awake" }, { "À fond dedans", "Full steam" }, { "Gros appétit", "Big appetite" }, { "Roi des tokens", "Token king" }, { "Grand luxe", "High life" }, { "Force de la nature", "Force of nature" }, { "Monument historique", "Living monument" }, { "Légende galactique", "Galactic legend" }, { "Maître de l'univers", "Master of the universe" },

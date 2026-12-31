@@ -1,0 +1,84 @@
+name: Proposer une extension / Submit an extension
+description: Une mascotte ou un décor pour le catalogue de Klaybou. A mascot or a backdrop for the Klaybou catalogue.
+title: "Extension : "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Chaque extension est vérifiée à la main avant d'entrer dans le catalogue. Toutes ne sont pas retenues, et il n'y a pas de délai garanti.
+
+        Thank you! Every extension is checked by hand before it enters the catalogue. Not all of them are accepted, and there is no guaranteed delay.
+  - type: input
+    id: name
+    attributes:
+      label: Nom de l'extension / Extension name
+      placeholder: Filou
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type / Kind
+      options:
+        - Mascotte / Mascot
+        - Décor / Backdrop
+    validations:
+      required: true
+  - type: dropdown
+    id: change
+    attributes:
+      label: Première fois ou nouvelle version ? / First time or new version?
+      options:
+        - Nouvelle extension / New extension
+        - Mise à jour d'une extension du catalogue / Update of an extension already in the catalogue
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Le même numéro que dans extension.json. The same number as in extension.json.
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: picture
+    attributes:
+      label: Une image / A picture
+      description: Une capture dans Klaybou, si possible. Glisse-la ici. A screenshot in Klaybou if you can. Drag it here.
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Les fichiers / The files
+      description: Le dossier de l'extension en .zip, glissé ici. S'il est trop lourd pour GitHub, mets un lien de téléchargement. The extension folder as a .zip, dragged here. If it is too large for GitHub, add a download link.
+    validations:
+      required: true
+  - type: textarea
+    id: origin
+    attributes:
+      label: D'où viennent les images ? / Where do the pictures come from?
+      description: Faites par toi, avec quel logiciel, ou à partir de quoi et sous quelle licence. Made by you, with which software, or based on what and under which licence.
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Nom d'auteur à afficher / Author name to show
+      description: Il sera public. It will be public.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Avant d'envoyer / Before you send
+      options:
+        - label: Je l'ai essayée dans Klaybou et elle s'affiche sans erreur. I tried it in Klaybou and it shows no error.
+          required: true
+        - label: J'ai le droit de partager ces images, et j'accepte qu'elles soient distribuées avec Klaybou. I have the right to share these pictures, and I agree to their distribution with Klaybou.
+          required: true
+        - label: Elle ne reprend pas un personnage ou une marque qui appartient à quelqu'un d'autre. It does not copy a character or a brand that belongs to someone else.
+          required: true
+        - label: Elle ne contient rien de choquant, ni d'informations personnelles. It contains nothing offensive and no personal information.
+          required: true

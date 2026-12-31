@@ -31,6 +31,8 @@ namespace Klaybou
         double scrolled;
         DateTime mixed;
 
+        public event Action Quitting = delegate { };
+
         public CustomizeWindow()
         {
             Ui.Dialog(this);
@@ -182,6 +184,7 @@ namespace Klaybou
             DockPanel.SetDock(done, Dock.Right);
             bottom.Children.Add(done);
             bottom.Children.Add(Look.Button(null, Say.It("Tout remettre par défaut"), Look.Text, Look.Glass, Look.GlassHover, () => { Settings.Defaults(); }));
+            bottom.Children.Add(Look.Button("\uE7E8", Say.It("Éteindre Klaybou"), Look.Text, Look.Glass, Look.GlassHover, () => Quitting()));
 
             var all = new Grid();
             all.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
